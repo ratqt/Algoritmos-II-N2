@@ -1,25 +1,8 @@
-/*
- * 01 – Criar uma tela de login e senha para poder entrar no sistema. Login e senha devem ser
- * fixos: Exemplo: uniavan e senha 123
- * OK
- *
- * 02 - Solicitar o tipo de EIXO que pode ser: Truck, Toco e Carreta 03 eixos.
- * OK
- *
- * 03 - Vincular os pneus nos eixos. O pneu é sempre um número. Esse número deve ser único.
- * Ou seja, não pode ter números repetidos. Esse número de pneus é o que chamamos número
- * de fogo (marcação de fogo usado nos pneus).
- * OK
- *
- * 04 - Permitir realizar o rodizio entre os pneus nos eixos que pode ser: Truck, Toco e Carreta
- * 03 eixos. Exemplo: No pneu Dianteiro esquerdo tem o pneu de número 47 e o sistema deve
- * permitir trocar pelo pneu 72. Feito o processo, o sistema deve permitir listar a nova
- * disposição dos pneus.
- * 
- *
- * 05 – Criar uma tela de legenda (falando sobre os eixos. Tem exemplos abaixo).
- *
- *
+/* N2 Tabalho Algoritmos II
+ * Feito por:
+ * Roger Alan Torquato,
+ * Gabriel Moraes Vieira,
+ * Henrique Galvão Alves da Silva
  */
 
 #include <stdio.h>
